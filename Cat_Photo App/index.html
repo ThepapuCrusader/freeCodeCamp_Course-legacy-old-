@@ -1,1 +1,91 @@
+<!DOCTYPE html> <!-- Esta linea declara que este documento es de tipo html5 la ultima version de html -->
+<html lang="en"> <!-- el atributo "lang" especifica el idioma principal del contenido de la pagina -->
+<head>
+     <!-- esta linea especifica la codificacion de caracteres para el documento -->
+    <title>CatPhotoApp</title>
+</head>
+<body>
+    <main>
+        <h1>CatPhotoApp</h1>
+        <section>
+            <h2>Cat Photos</h2>
+            <p>Everyone loves <a href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg">cute cats</a> online!</p>
+            <!--Algo divertido es que antes de las etiquetas "<a>" se pueden agregar caracteres y aun 
+            asi se podran ver en la pagina, pero por temas de orden es mejor anidar los caracteres y la etiqueta "<a>" dentro de un "<p>" -->
+            <p>See more <a target="_blank" href="https://freecatphotoapp.com">cat photos</a> in our gallery.</p>
+            <a href="https://freecatphotoapp.com">  <!-- Las etiquetas vacias son aquellas que no requieren una etiqueta de cierre como por ejemplo "<img>" -->
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg"
+                    alt="A cute orange cat lying on its back."></a>
+        </section>
+        <section>
+            <h2>Cat Lists</h2>
+            <h3>Things cats love:</h3>
+            <ul>
+                <li>Catnip</li>
+                <li>Laser pointers</li>
+                <li>Lasagna</li>
+            </ul>
+            <!-- Figure: Agrupa contenido relacionado al que posteriormente se le agrega la etiqueta "<figcaption>" que es como una descripcion del elemento agrupado. -->
+            <figure>
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg"
+                    alt="A slice of lasagna on a plate.">
+                <!-- la etiqueta "<em>" sirve para enfatizar texto pero en esencia es letra cursiva XDDD pa eso mejor pongo "<i>". -->
+                <!-- Update: <i> es para estilizar solo para que la letra sea mas llamativa en cambio <em> es para resaltar algo unico en el titulo/texto etc. -->
+                <figcaption>Cats <em>love</em> lasagna.</figcaption>
+            </figure>
+            <h3>Top 3 things cats hate:</h3>
+            <ol>
+                <li>Flea treatment</li>
+                <li>Thunder</li>
+                <li>Other cats</li>
+            </ol>
+            <figure>
+                <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch.">
+                <!-- la etiqueta "<strong>" sirve para resaltar texto considerado importante -->
+                <figcaption>Cats <strong>hate</strong> other cats.</figcaption> 
+            </figure>
+        </section>
+        <section>
+            <h2>Cat Form</h2>
+            <!-- "<form>" es un formulario y ya. -->
+            <!-- Ahora lo interesante viene con el atributo "action" que indica a donde seran enviados los datos recolectados -->
+            <form action="https://freecatphotoapp.com/submit-cat-photo">
+                <fieldset> <!-- la etiqueta "<fieldset>" es utilizada para agrupar elementos label e input en una "sección" -->
+                    <legend>Is your cat an indoor or outdoor cat?</legend> <!-- la etiqueta "<legend>" define una prgunta o titulo para el contenido del "<fieldset>" -->
+                    <!-- el atributo "checked" sirve para dejar una casilla marcada de forma predeterminada -->
+                    <label><input checked value="indoor" id="indoor" type="radio" name="indoor-outdoor"> Indoor</label>
+                    <label><input value="outdoor" id="outdoor" type="radio" name="indoor-outdoor"> Outdoor</label>
+                    <!--"radio" el atributo radio sirve para elegir de entre una gama de ociones predeterminadas -->
+                    <!-- La etiquetra "<label>" asocia el texto con el boton de elecccion, por lo que si clickeas en el texto se selecciona el boton -->
+                    <!-- "id="" selector unico" -->
+                    <!-- Para que los 2 botones no esten seleccionados al mismo tiempo se le debe agragar el atributo "name" con un valor que sea identico en los botones -->
+                    <!-- el atributo "value" le otorga un valor a cada boton cuando sea enviado a la url antes declarada, funciona de forma similar al atributo "name" -->
+                </fieldset> 
+                <fieldset>
+                    <legend>What is your cat's personality?</legend>
+                    <!-- "checkbox" atributro que permite crear un checkbox (una tabla para marcar casillas, ni sabia que se llamaban "checkbox") -->
+                    <!-- "for" un atributo que asocia el texto con el checkbox -->
+                    <!-- el atributo "name" sirve para otorgarle un nombre al formulario facilitando el envio de datos al servidor -->
+                    <input checked id="loving" value="loving" type="checkbox" name="personality" checked> <label for="loving">Loving</label>
+                    <input id="lazy" value="lazy" type="checkbox" name="personality"> <label for="lazy">Lazy</label>
+                    <input id="energetic" value="energetic" type="checkbox" name="personality"> <label for="energetic">Energetic</label>
+                </fieldset>
+                <input type="text" name="catphotourl" placeholder="cat photo URL" required>
+                <!-- "<input>" etiqueta vacia para ingresar texto (traumas de python) -->
+                <!-- "type" atributo que indica el tipo de dato a ingresar -->
+                <!-- "name" es como una variable, su funcion es darle un valor que haga mas facil la identificacion de los datos -->
+                <!-- "placeholder" es un texto que aparece dentro del input como una pista de lo que debe ingresar el usuario -->
+                <!-- "required" atributo que vuelve obligatorio rellenar el formulario -->
+                <button type="submit">Submit</button>
+                <!-- un boton y ya. -->
+                <!-- "Type="submit" hace mas claro al usuario que es un boton para subir datos" -->
+            </form>
+        </section>
+    </main>
+    <footer> <!-- en el footer va infomarcion como copyright, informacion sobre el autor de la pagina e informacion sobre la empresa relacionada con la pagina-->
+        <p>No Copyright - <a href="https://www.freecodecamp.org">freeCodeCamp.org</a></p>
+    </footer>
+</body>
+</html>
+
 
