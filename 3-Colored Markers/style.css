@@ -1,0 +1,98 @@
+h1 {
+    text-align: center;
+}
+
+.container {
+    background-color: rgb(255,255,255);
+    padding: 10px 0;
+    /* "Red, Green, Blue" o RGB los colores de los pixeles usados en todos los dipositivos electronicos, con los 3 valores de la funcion declarada en la linea anterior 
+    se pueden modifcar y dar origen a distintos colores */
+    /* Red, Green, Blue (en ese orden) son los 3 numeros de la funcion rgb(), 0 signifca que hay un 0% de ese color (por eso se ve negro), 255 refleja un 100% de ese color */
+    /* Si coloco los 3 valoes al maximo me dara un blanco puro */
+}
+
+.marker {
+  width: 200px;
+  height: 25px;
+  margin: 10px auto;
+/* Nota: cuando el margin es de un solo valor representa los 4 margin preexistentes, 
+cuando es de dos valores el primero es margen superior e inferior y el segundo valor es derecho e izquierdo*/
+}
+
+.cap {
+  width: 60px;
+  height: 25px;
+}
+
+.sleeve {
+  width: 110px;
+  height: 25px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-left: 10px double rgba(0, 0, 0, 0.75);
+  /* "solid": borde solido, "double": borde doble con un espacio entre ambas lineas */
+  /* opacity: 0.5; */
+  /* Opacity: controla la transparencia de un elemento, donde 0 es completamente transparente y 1 es completamente opaco */
+}
+
+.cap, .sleeve {
+  display: inline-block;
+}
+
+
+.red {
+  background: linear-gradient(rgb(122, 74, 14), rgb(245,62,113), rgb(162,27,27));
+  box-shadow: 0 0 20px 0 rgba(83, 14, 14, 0.8);
+}
+
+.green {
+  background: linear-gradient(#55680D, #71F53E, #116C31);
+  box-shadow: 0 0 20px 0 #3B7E20CC;
+}
+
+.blue {
+  background: linear-gradient(hsl(186,76%,16%), hsl(223, 90%, 60%), hsl(240,56%,42%));
+  box-shadow: 0 0 20px 0 hsla(223, 59%, 31%, 0.8);
+}
+
+
+
+/* box-shadow: permite aplicar una o mas sombras a un elemento  */
+/* este elemento se compone de 3 propiedades (box-shadow: offsetX offsetY color;)*/
+/* offsetX: desplazamiento horizontal de la sombra, un valor positivo lo mueve a la derecha mientras que uno negativo lo mueve a la izquierda (acepta pixeles y otros valores de css) */
+/* offsetY: desplazamiento vertical de la sombra, un valor positivo lo mueve hacia abajo mientras que uno negativo lo mueve hacia arriba (acepta pixeles y otros valores de css) */
+/* El height y width de una sombra esta determinado por el ancho del elemento al que es aplicado, existe una propiedad la cual es "spreadRadius" (cuarto argumento de box-shadow) la cual extiende la sombra incluso mas alla del elemento al cual es aplicado */
+/* Al aplicar lo anterior descrito se puede ver que la sombra tiene sus bordes afilados para corregir esto existe una propiedad llamada "blurRadius"
+(ejemplo: box-shadow: offsetX offsetY blurRadius color;) lo que hace esta propiedad es desenfocar la sombra asemejandose a un objeto distante y borroso*/
+
+/* PRIMARY COLORS */
+/* rgb(255,0,0) = ROJO/RED // rgb(0,255,0) = VERDE/GREEN // rgb(0,0,255) = AZUL/BLUE */
+
+/* SECONDARY COLORS*/
+/* rgb(255,255,0) = AMARILLO/YELLOW // rgb(0,255,255) = CIAN/CYAN // rgb(255,0,255) = MAGENTA/MAGENTA */
+
+/* TERTIARY COLORS */
+/* rgb(255,127,0) = NARANJA/ORANGE // rgb(0,255,127) = VERDE_PRIMAVERA/SPRING_GREEN // rgb(127,0,255) = VIOLETA/VIOLET */
+/* rgb(127,255,0) = VERDE_CHARTREUSE/CHARTREUSE_GREEN // rgb(0,127,255) = AZUR/AZURE // rgb(255,0,127) = ROSA/ROSE*/
+
+
+/* COLORES HEXADECIMALES */
+/* Son la misma mrd que el rgb. Ejemplo: "#00FF00" (rgb(0,255,0)) el primer par de caracteres represantan el Red del RGB, el segundo par el Green y el tercero el Blue */
+/* Nota adicional: Los colores hexadecimales consisten en 16 valores que van del 0-9 y luego A-F (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F) por lo tanto
+los caracteres "00" representan el 0% de un color mientras que "FF" es el 100% de un color. Ejemplo si al color #00FF00 (verde) la primera "F" la reemplazo por un "7" el color perdera intensidad. */
+/* HEX COLORS */
+/* #00FF00 = VERDE/GREEN // */
+
+
+/* HSL COLORS*/
+/* Funcion: hsl(valor,valor,valor) */
+/* Los colores HSL funcionan de forma similar a los vistos anteriormente, los colores HSL (Hue, Saturation, Lightness o matiz, saturación, luminosidad) constan de 3 argumentos:
+1- "hue" va del 0-360, 2- "saturation" 0-100%, 3- "lightness" 0-100%. */
+
+
+/* LINEAR-GRADIENT // DEGRADADOS*/
+/* Funcion: linear-gradient(gradientDirection, color1, color2, ...etc) */
+/* linear-gradient() si al argumento "gradientDirection" no se le da un valor se le asigna automaticamente uno de "180deg"*/
+/* Esta funcion lo que hace es crear un degradado (color o colores que progresivamente se transforman en otro), en la funcion el primer argumento es la direccion 
+en la que se transformaran el o los colores, los demas argumentos (argumentos que pueden declararse como rgb, de forma que puedes anidar una funcion rgb en uno de los mencionados argumentos) son los colores que quieres transformar. */
+/* COLOR-STOPS: ajuste preciso de espacio que va a usar un color en el degradado ejemplo: linear-gradient(90deg, red 90%, blue), esto quiere decir que el color "red" 
+usara el 90% del espacio disponible (linear-gradient de forma predeterminada le asigna al primer valor un 0%, al segundo un 50% y al tercero un 100%)*/
