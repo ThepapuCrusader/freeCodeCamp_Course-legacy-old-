@@ -1,0 +1,46 @@
+* {
+  /*box-sizing: content-box;*/ /* Configuracion predeterminado del navegador para modelo de cajas, todos los elementos tienen valores por defecto por ende si nosotros le agregamos mas estos se suman con los del navegador lo que hace que el elemento se descuadre*/
+  box-sizing: border-box; /* border-box hace que las propiedades (width, padding y border) que yo defina se incluyan dentro del tamaño (width y height) del elemento en vez de sumarse a estos */
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f5f6f7;
+}
+
+.header {
+  text-align: center;
+  text-transform: uppercase; /* Transforma el texto a mayusculas */
+  padding: 32px;
+  background-color: #0a0a23;
+  color: #fff;
+  border-bottom: 4px solid #fdb347;
+}
+
+.gallery {
+  display: flex; /* flexbox tiene un eje principal y otro transversal, el principal es definido por "flex-direction" */
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center; /* "justify-content" determina como se comportan los elementos a lo largo del eje principal */
+  align-items: center; /* "align-items" determina como se comportan los elementos a lo largo del eje transversal */
+  padding: 20px 10px;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 16px; /* Proporciona un espacio de separacion entre filas y columnas, esta propiedad se subdivide en 2, 1- column-gap y 2- row-gap */
+} 
+
+.gallery img {
+  width: 100%;
+  max-width: 350px;
+  height: 300px;
+  object-fit: cover; /* "object-fit" especifica como el contenido de un elemento debe ajustarse a asu contenedor son distorsionarse en el proceso, con "cover" le decimos al imagen que cubra todo el contenedor (img) 
+  manteniendo sus proporciones (recortando excesos si es necesario) */
+  border-radius: 10px; 
+}
+
+.gallery::after { /* "::after" crea un pseudo elemento que se posiciona como el ultimo hijo del elemento selecionado (en este caso .galery), este pseudoelemento no afecat el contenido del html, su uso es meramente decorativo.
+  PD: si o si necesita la propiedad "content" para ser renderizado*/
+  content: "";
+  width: 350px;
+}
