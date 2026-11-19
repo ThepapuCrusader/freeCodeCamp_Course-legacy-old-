@@ -1,3 +1,3 @@
-# Decimo Tercer Proyecto: Piano
+# Doceavo Proyecto: Pintura de un Gato
 
-### Descripción: Un puto piano pero estupidamente responsivo.
+### Descripcion: Por primera vez aprendi lo util que puede llegar a ser position absolute.
