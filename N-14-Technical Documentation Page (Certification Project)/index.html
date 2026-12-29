@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main id="main-doc">
+      <nav id="navbar">
+        <header>JS Documentation</header>
+        <ul>
+          <li><a href="#Introduction" class="nav-link">Introduction</a></li>
+          <li><a href="#First_steps" class="nav-link">First steps</a></li>
+          <li><a href="#Data_types" class="nav-link">Data Types</a></li>
+          <li><a href="#Conditionals" class="nav-link">Conditionals</a></li>
+          <li><a href="#Loops" class="nav-link">Loops</a></li>
+          <li><a href="#Objects" class="nav-link">Objects</a></li>
+          <li><a href="#Functions" class="nav-link">Functions</a></li>
+          <li><a href="#Reference" class="nav-link">Reference</a></li>
+        </ul>
+      </nav>
+      
+      <div class="content">
+        <header>
+          <img src="https://logodownload.org/wp-content/uploads/2022/04/javascript-logo-4.png">
+          <h1 id="title">JavaScript</h1>
+        </header>
+        
+        <section class="main-section" id="Introduction">
+          <header>Introduction</header>
+          <h2>Welcome to <em>JavaScript</em></h2>
+          <p>
+            Well, before we get started with this important language, there are a couple of things you should keep in mind:
+          </p>
+          <hr>
+          <ul>
+            <li>1. You should have a basic understanding of programming</li>
+            <li>2. You should have advanced or intermediate knowledge of HTML/CSS.</li>
+            <li>3. You should be eager to learn</li>
+          </ul>
+        </section>
+          
+        <section class="main-section" id="First_steps">
+          <header>First Steps</header>
+          <p>
+            As is customary (for better or worse), the most basic exercise when learning a new programming language is the legendary and much-lauded “Hello, world.” So let's get started:
+          </p>
+          <hr>
+          <pre>
+            <code>console.log("Hello World!")</code>
+          </pre>
+          <hr>
+          <p>
+            As the line itself says, “Hello World!” will appear in the console (unless you have an interpreter installed and can see it directly). To view this, link the JavaScript file to an HTML file, then press F12 and go to “Console”.
+          </p>
+          <hr>
+          <p>
+            Another common topic when you're just starting out with a new programming language is variables. Here are some examples:
+          </p>
+          <code>let averageVar1 = value;</code><br>
+          <code>const averageVar2 = value;</code><br>
+          <code>var averageVar3 = value;</code><br>
+          <hr>
+          <p>
+            Above are three ways to declare a variable, but each one has its own differences.
+            <ol>
+              <li>
+                <b>"let"</b>: local variable—that is, if it is declared within a block of code, whether it's a function or something else, that variable will only exist within that block.
+              </li>
+              <li>
+                <b>"const</b>: as the name suggests, it is a constant; its value cannot be changed once it has been declared.
+              </li>
+              <li>
+                <b>"var"</b>: global variable accessible from anywhere. Currently, it is not recommended to use it. 
+              </li>
+            </ol>
+          </p>
+        </section>
+        <section class="main-section" id="Data_types">
+          <header>Data Types</header>
+          <p>
+            In this unique language, there are 8 main data types (7 primitive types + 1 reference type). Let's review each one below.
+          </p>
+          <hr>
+          <code>let String = "ACDSFF"</code>
+          <p>String: No explanation needed. PD: Strings in Javascript are inmutable.</p>
+          <hr>
+          <code>let Number = 12; let number2 = 123.232;</code>
+          <p>Number: Integers and floats.</p>
+          <hr>
+          <code>let BigInt = 34209470324n</code>
+          <p>BigInt: Usually used for data that exceeds the limit of number.</p>
+          <hr>
+          <code>let Boolean = true; let Boolean2 = false</code>
+          <p>Boolean: As same with JavaScript, no explanation needed</p>
+          <hr>
+          <code>let Undefined;</code>
+          <p>Undefined: It is as simple that it appears: a variable not initialized</p>
+          <hr>
+          <code>let Null = null;</code>
+          <p>Null: Unlike "Undefined", null is much closer to an object, that is where lies the difference</p>
+          <hr>
+          <code>const Symbol1 = Symbol("90oi")</code>
+          <p>Symbol: The purpose of such a feature is to create a unique and immutable identifier; it is frequently found in "objects".</p>
+        </section>
+        <section class="main-section" id="Conditionals">
+          <header>Conditionals</header>
+          <pre>
+            <code>
+              if (condition) {
+                // Block of code
+              }
+            </code>
+          </pre>
+          <p>
+            Conditionals are special pieces of code that are executed only when a Boolean condition—which we define ourselves—is met (usually True, but it can also be the opposite).
+            Let's see the nest example:
+          </p>
+          <pre>
+            <code>
+              let age = 24
+
+              if (age > 18){
+                console.log("Congratulations!")
+                console.log("You are now of legally age")
+              }
+            </code>
+          </pre>
+          <p>
+            The 'console.log' inside the if statement is displayed only if age is greater than 18 (the Boolean condition).
+          </p>
+        </section>
+        <section class="main-section" id="Loops">
+          <header>Loops</header>
+          <p>
+            “Loops” are pieces of code that repeat until a predefined condition (similar to conditional statements) is met. There are two types of loops: 'while' and “for”; depending on the situation, one may be more useful than the other.
+            Let's start with the first one
+          </p>
+          <pre>
+            <code>
+              while (condition) {
+              // code block to be executed
+              }
+            </code>
+          </pre>
+          <p>
+            'While' repeats the code nested inside it until the specified condition is met. Let's look at an example.
+          </p>
+          <pre>
+            <code>
+              while (i < 10) { 
+                text +="The number is " + i; 
+                i++; 
+              }
+            </code>
+          </pre>
+          <p>
+            In the code shown above, as long as the counter 'i' is less than 10, it will store the value of 'i' in the variable 'text' and then increment the value of 'i'.
+          </p>
+          <hr>
+          <p>
+            The 'For' loop, similar to the 'While' loop, repeats a block of code until its (Boolean) condition is False; this loop is especially useful with iterable objects (strings, arrays, maps, etc.).
+          </p>
+          <pre>
+            <code>
+              for (exp 1, exp 2, exp 3) {
+                // block of code
+              }
+            </code>
+          </pre>
+          <p>
+            This loop has three optional but useful “expressions”: the first is executed once before the loop code is activated, the second defines the condition for executing the code block, and the third is executed every time the current iteration of the loop ends.
+            Let's see a more practical example:
+          </p>
+          <pre>
+            <code>
+              for (let i = 0; i < 5; i++) {
+                text += "The number is " + i;
+              }
+            </code>
+          </pre>
+          <p>
+            As you can see, “let i = 0” is the first expression and creates the counter; “i < 5” is the second expression and specifies that the loop code will execute until 5 is greater than the counter; and finally, “i++,” the third expression, increments the counter after each iteration of the loop. 
+          </p>
+        </section>
+        <section class="main-section" id="Objects">
+          <header>Objects</header>
+          <p>
+            Objects are special variables that can store data and functions, just like a dictionary in Python; this data is stored as key-value pairs.
+          </p>
+          <hr>
+          <p>
+            They are also widely used to describe everyday objects in code, as in the following example.
+          </p>
+          <pre>
+            <code>
+              const = car {
+                type: "fiat",
+                model: "500",
+                color: "withe"
+              }
+            </code>
+          </pre>
+        </section>
+        <section class="main-section" id="Functions">
+          <header>Functions</header>
+          <p>Functions are reusable blocks of code (defined by you) that you can “call” whenever you need them.</p>
+          <pre>
+            <code>
+              function printHelloWorld() {
+                console.log("Hello World")
+              }
+            </code>
+          </pre>
+          <p>How to call a Function?</p>
+          <pre>
+            <code>
+              printHelloWorld()
+            </code>
+          </pre>
+          <p>
+            There are also functions with parameters (arguments that you pass to them) that take those parameters to perform an operation and return a result.
+          </p>
+          <pre>
+            <code>
+              function sum(a,b){
+                return a+b
+              }
+            </code>
+          </pre>
+        </section>
+        <section class="main-section" id="Reference">
+          <header>Reference</header>
+          <div>
+            <ul>
+              <li>All the information provided here was taken from <a href="https://www.w3schools.com/js/">W3Schools</a></li>
+            </ul>
+          </div>
+        </section>
+      <div>
+    </main>
+  </body>
+</html>

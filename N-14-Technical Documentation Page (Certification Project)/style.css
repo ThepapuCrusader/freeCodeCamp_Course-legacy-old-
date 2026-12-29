@@ -1,0 +1,176 @@
+:root {
+  color-scheme: dark;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Verdana;
+}
+
+a {
+  color: currentColor;
+}
+
+h2 {
+  margin: 0.75rem;
+  font-size: 1.8em;
+}
+
+h2, h3 {
+  font-weight: 400;
+}
+
+p {
+  font-size: 20px;
+}
+
+
+hr {
+  border: transparent;
+  height: 1rem;
+}
+
+header:has(img) {
+  display: flex;
+  align-items: center; 
+  justify-content: flex-start;
+  border-bottom: 2px solid #e0e0e0;
+  padding: 0.54rem 2rem;
+  gap: 1.5rem;
+}
+
+img {
+  width: 7.6%;
+  height: 7.6%;
+}
+
+#title {
+  font-family: Tahoma;
+  font-size: 3.5rem;
+}
+
+#main-doc {
+  display: flex;
+  flex-direction: row;
+}
+
+.content {
+  width: 100%;
+}
+
+#navbar {
+  position: sticky;
+  top: 0;
+
+  border-right: 2px solid gray;
+  max-width: 250px;
+  width: 230px;
+  height: 512px;
+}
+
+#navbar header {
+  font-size: 1.6rem;
+  font-weight: 500;
+  padding: 0.8rem;
+}
+
+ul {
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+}
+
+#navbar li {
+  font-size: 1.1em;
+  padding: 0.9rem 1.5rem;
+  border-top: 2px solid gray;
+  transition: all 0.25s;
+}
+
+#navbar li:hover {
+  background-color: whitesmoke;
+  color: black;
+}
+
+#navbar li:last-of-type {
+  border-bottom: 2px solid gray;
+}
+
+.main-section {
+  padding: 1rem 1.5rem;
+}
+
+.main-section header {
+  font-size: 2.5em;
+}
+
+section p, section ul, section pre, section code {
+  margin: 1rem 2rem;
+}
+
+section ol {
+  margin-left: 3.5rem;
+}
+
+@media (max-width:500px) {
+  .content {
+    max-width: 340px;
+  }
+
+  h2 {
+    font-size: 1.4em;
+  }
+
+  p, li {
+    font-size: 14px;
+    text-wrap: balance;
+  }
+
+  header:has(img) {
+    padding: 0.54rem 1rem;
+  }
+
+  #title {
+    font-family: Tahoma;
+    font-size: 1.8rem;
+  }
+
+  #navbar {
+    max-width: 134px;
+
+    height: 426px;
+  }
+
+  #navbar header {
+    font-size: 1em;
+    padding: 0.4rem;
+  }
+
+  #navbar li {
+    font-size: 0.8em;
+  }
+
+  .main-section {
+    padding: 0.5rem;
+  }
+
+  section p, section ul, section code {
+    margin: 0.5rem;
+  }
+
+  section pre {
+    margin-left: -5rem;
+  }
+
+  .main-section header {
+    font-size: 2em;
+  }
+}
